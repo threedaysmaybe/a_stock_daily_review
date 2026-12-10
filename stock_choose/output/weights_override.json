@@ -1,42 +1,30 @@
 {
   "momentum_20d": {
-    "weight": 0.2461,
-    "direction": -1
-  },
-  "volume_ratio": {
-    "weight": 0.1589,
+    "weight": 0.1319,
     "direction": 1
   },
-  "float_market_cap": {
-    "weight": 0.0318,
+  "main_net_inflow": {
+    "weight": 0.2795,
+    "direction": 1
+  },
+  "volume_ratio": {
+    "weight": 0.106,
+    "direction": -1
+  },
+  "turnover": {
+    "weight": 0.0257,
     "direction": -1
   },
   "ma_bias": {
-    "weight": 0.0397,
+    "weight": 0.0534,
     "direction": 1
   },
   "amplitude": {
     "weight": 0.01,
-    "direction": 1
+    "direction": -1
   },
-  "pe_ttm": {
-    "weight": 0.01,
-    "direction": 1
-  },
-  "pb": {
-    "weight": 0.0102,
-    "direction": 1
-  },
-  "dividend_yield": {
-    "weight": 0.5,
-    "direction": 1
-  },
-  "total_market_cap": {
-    "weight": 0.1221,
-    "direction": 1
-  },
-  "roe": {
-    "weight": 0.1006,
+  "turnover_5d": {
+    "weight": 0.0119,
     "direction": 1
   }
 }
