@@ -27,7 +27,7 @@ short_term:
       direction: -1
     float_market_cap:
       query: 流通市值
-      weight: 0.0318
+      weight: 0.15
       direction: -1
     ma_bias:
       weight: 0.0534
