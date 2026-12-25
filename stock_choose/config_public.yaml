@@ -15,7 +15,7 @@ short_term:
       direction: 1
     main_net_inflow:
       query: 主力资金流向
-      weight: 0.2412
+      weight: 0.25
       direction: 1
     volume_ratio:
       query: 量比
