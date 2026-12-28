@@ -34,5 +34,21 @@
   "dividend_yield": {
     "weight": 0.0636,
     "direction": 1
+  },
+  "amplitude": {
+    "weight": 0.05,
+    "direction": -1
+  },
+  "pb": {
+    "weight": 0.05,
+    "direction": -1
+  },
+  "roe": {
+    "weight": 0.05,
+    "direction": 1
+  },
+  "main_net_inflow": {
+    "weight": 0.0,
+    "direction": 1
   }
 }
